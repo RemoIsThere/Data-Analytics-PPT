@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Analytics: Uber, Amazon, Spotify</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #f4f4f9;
+            color: #333;
+            margin: 0;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .slide-container {
+            width: 100%;
+            max-width: 1000px;
+            margin-bottom: 60px;
+            background: #fff;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+            overflow: hidden;
+            aspect-ratio: 16 / 9;
+            display: flex;
+            flex-direction: column;
+        }
+        .company-header {
+            background: #2c3e50;
+            color: white;
+            padding: 15px 40px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            display: flex;
+            justify-content: space-between;
+            letter-spacing: 1px;
+        }
+        .slide-content {
+            padding: 60px;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+        .slide-content h1 {
+            color: #2c3e50;
+            font-size: 3rem;
+            margin-top: 0;
+            margin-bottom: 20px;
+        }
+        .slide-content h2 {
+            color: #34495e;
+            font-size: 2.5rem;
+            margin-top: 0;
+            margin-bottom: 30px;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 10px;
+            display: inline-block;
+        }
+        .slide-content p {
+            font-size: 1.5rem;
+            color: #555;
+        }
+        .slide-content ul {
+            font-size: 1.8rem;
+            line-height: 2;
+            color: #444;
+        }
+        .slide-content li {
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 1/30</span></div>
+        <div class="slide-content">
+            <h1>Uber: The Logistics & Dynamic Pricing Engine</h1>
+            <p>From a simple CRUD app to a global distributed system.</p>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 2/30</span></div>
+        <div class="slide-content">
+            <h2>The Two-Sided Marketplace</h2>
+            <ul>
+                <li><strong>Supply:</strong> Drivers looking for fares.</li>
+                <li><strong>Demand:</strong> Riders looking for cars.</li>
+                <li><strong>The Core Goal:</strong> Market Liquidity.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 3/30</span></div>
+        <div class="slide-content">
+            <h2>Greedy Algorithms vs. Batch Matching</h2>
+            <ul>
+                <li>Traditional Dispatch: Local Optimization (closest car wins).</li>
+                <li>Uber's Approach: Global Optimization.</li>
+                <li>Constructing a bipartite matching graph in real-time.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 4/30</span></div>
+        <div class="slide-content">
+            <h2>Microservices at Scale (DOMA)</h2>
+            <ul>
+                <li>Moving away from the Monolith backend.</li>
+                <li>Domain-Oriented Microservices Architecture.</li>
+                <li>Separation of concerns: Routing, Identity, Payments.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 5/30</span></div>
+        <div class="slide-content">
+            <h2>Mapping the World: H3 Geospatial Indexing</h2>
+            <ul>
+                <li>Standard latitude/longitude is inefficient for fast database queries.</li>
+                <li>The Solution: Hexagonal Grids.</li>
+                <li>Equidistant edges for rapid math.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 6/30</span></div>
+        <div class="slide-content">
+            <h2>Michelangelo: Uber's ML Platform</h2>
+            <ul>
+                <li>An internal Machine Learning-as-a-Service system.</li>
+                <li>Handles feature engineering and model deployment.</li>
+                <li>Executing millions of predictions per second.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 7/30</span></div>
+        <div class="slide-content">
+            <h2>Predicting the Future: DeepETA</h2>
+            <ul>
+                <li>Speed limits and distance aren't enough.</li>
+                <li>Deep learning architectures for time prediction.</li>
+                <li>Factoring in weather, traffic, and historical edge-weights.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 8/30</span></div>
+        <div class="slide-content">
+            <h2>Dynamic (Surge) Pricing</h2>
+            <ul>
+                <li>Not just for profit; for system survival.</li>
+                <li>Price Elasticity of Demand.</li>
+                <li>Dehydrating demand while incentivizing supply.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 9/30</span></div>
+        <div class="slide-content">
+            <h2>The Tech Stack Overview</h2>
+            <ul>
+                <li><strong>Client:</strong> React / React Native.</li>
+                <li><strong>Backend:</strong> Node.js, Go, Java microservices.</li>
+                <li><strong>Data fetching:</strong> GraphQL (preventing over-fetching).</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">UBER <span>Slide 10/30</span></div>
+        <div class="slide-content">
+            <h2>Uber Summary</h2>
+            <ul>
+                <li>Data bridges the physical and digital world.</li>
+                <li>Algorithmic matching prevents system failure.</li>
+                <li>Machine learning runs the logistics.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 11/30</span></div>
+        <div class="slide-content">
+            <h1>Amazon: The Anticipatory Supply Chain</h1>
+            <p>Eliminating the lag between impulse and physical delivery.</p>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 12/30</span></div>
+        <div class="slide-content">
+            <h2>The Amazon Flywheel</h2>
+            <ul>
+                <li>Lower Prices &rarr; Better Customer Experience.</li>
+                <li>More Traffic &rarr; Attracts Third-Party Sellers.</li>
+                <li>Greater Selection &rarr; Economies of Scale.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 13/30</span></div>
+        <div class="slide-content">
+            <h2>The Scale Problem</h2>
+            <ul>
+                <li>Managing over 400 million distinct products.</li>
+                <li>Standard relational database math breaks at this level.</li>
+                <li>Ingesting weather, economy, and historical trends.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 14/30</span></div>
+        <div class="slide-content">
+            <h2>SCOT: The Central Nervous System</h2>
+            <ul>
+                <li>Supply Chain Optimization Technologies.</li>
+                <li>Automated, deep-learning inventory management.</li>
+                <li>Multi-echelon staging across the country.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 15/30</span></div>
+        <div class="slide-content">
+            <h2>Anticipatory Shipping</h2>
+            <ul>
+                <li>Predicting your purchase before it happens.</li>
+                <li>Staging inventory locally.</li>
+                <li>Cutting the "Last Mile" latency to zero.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 16/30</span></div>
+        <div class="slide-content">
+            <h2>User-to-User vs. Item-to-Item</h2>
+            <ul>
+                <li>Why traditional Collaborative Filtering fails.</li>
+                <li>The sparse matrix computation problem.</li>
+                <li>Amazon compares Items to Items instead of Users to Users.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 17/30</span></div>
+        <div class="slide-content">
+            <h2>The Recommendation Engine</h2>
+            <ul>
+                <li>Drives 35% of total revenue.</li>
+                <li>Real-time updates based on dwell time and cart adds.</li>
+                <li>A true graph database application.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 18/30</span></div>
+        <div class="slide-content">
+            <h2>Algorithmic Dynamic Pricing</h2>
+            <ul>
+                <li>Prices change millions of times a day.</li>
+                <li>Scraping competitor APIs autonomously.</li>
+                <li>Balancing margin vs. buy-box ownership.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 19/30</span></div>
+        <div class="slide-content">
+            <h2>The Ultimate Byproduct: AWS</h2>
+            <ul>
+                <li>Building the infrastructure internally first.</li>
+                <li>Realizing data storage/compute was the real product.</li>
+                <li>Commercializing the backend architecture.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">AMAZON <span>Slide 20/30</span></div>
+        <div class="slide-content">
+            <h2>Amazon Summary</h2>
+            <ul>
+                <li>Data predicts physical world demands.</li>
+                <li>Algorithms drive pricing and recommendations.</li>
+                <li>Backend scale creates new trillion-dollar business lines.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 21/30</span></div>
+        <div class="slide-content">
+            <h1>Spotify: The Algorithmic DJ</h1>
+            <p>Hyper-personalization in a fully commoditized market.</p>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 22/30</span></div>
+        <div class="slide-content">
+            <h2>The Commodity Problem</h2>
+            <ul>
+                <li>When the product is identical across competitors, Discovery is the moat.</li>
+                <li>Spotify is fundamentally a data-mining operation.</li>
+                <li>Your listening history is their primary asset.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 23/30</span></div>
+        <div class="slide-content">
+            <h2>Event Streaming (Apache Kafka)</h2>
+            <ul>
+                <li>Processing billions of backend events daily.</li>
+                <li>Capturing play, pause, skip, scrub telemetry.</li>
+                <li>Real-time data pipelines replacing batch processing.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 24/30</span></div>
+        <div class="slide-content">
+            <h2>Mapping Music in a Vector Space</h2>
+            <ul>
+                <li>Converting users and songs into numerical arrays.</li>
+                <li>High-dimensional algorithmic embeddings.</li>
+                <li>Recommendations = Nearest Neighbor Search.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 25/30</span></div>
+        <div class="slide-content">
+            <h2>The Golden 30-Second Rule</h2>
+            <ul>
+                <li>Listening > 30s = Positive data signal.</li>
+                <li>Skipping < 30s = Negative penalty.</li>
+                <li>Training the AI with every UI interaction.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 26/30</span></div>
+        <div class="slide-content">
+            <h2>The BaRT Algorithm</h2>
+            <ul>
+                <li>Bandits for Recommendations as Treatments.</li>
+                <li>Governs the Home Screen logic.</li>
+                <li>Balancing Exploitation (familiar) vs. Exploration (new).</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 27/30</span></div>
+        <div class="slide-content">
+            <h2>Natural Language Processing (NLP)</h2>
+            <ul>
+                <li>Analyzing text entirely off the platform.</li>
+                <li>Scraping music blogs, Reddit, and news APIs.</li>
+                <li>Associating human cultural adjectives with audio files.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 28/30</span></div>
+        <div class="slide-content">
+            <h2>Convolutional Neural Networks (CNNs)</h2>
+            <ul>
+                <li>The AI actually "listens" to the raw MP3s.</li>
+                <li>Analyzing audio spectrogram images.</li>
+                <li>Extracting BPM, acousticness, and danceability mathematically.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 29/30</span></div>
+        <div class="slide-content">
+            <h2>The Viral Loop: Spotify Wrapped</h2>
+            <ul>
+                <li>Packaging raw database telemetry into a visual story.</li>
+                <li>Creating billions of organic, user-generated ad impressions.</li>
+                <li>The ultimate execution of data commercialization.</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="slide-container">
+        <div class="company-header">SPOTIFY <span>Slide 30/30</span></div>
+        <div class="slide-content">
+            <h2>Conclusion</h2>
+            <ul>
+                <li><strong>Uber:</strong> Real-time backend routing via geospatial data.</li>
+                <li><strong>Amazon:</strong> Predictive logistics and graph-based item correlations.</li>
+                <li><strong>Spotify:</strong> Unmatched hyper-personalization via audio CNNs.</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
